@@ -1,0 +1,8 @@
+node_modules/
+.gen/
+cdktf.out/
+terraform.*.tfstate*
+*.tfstate*
+.terraform/
+cdktf.out/
+.env

@@ -1,0 +1,2 @@
+# name  repo  commit   (git-cloned into /opt/data/skills/<name> at seed time)
+# example-skill https://github.com/you/example-skill <commit-sha>

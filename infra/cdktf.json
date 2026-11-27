@@ -1,0 +1,8 @@
+{
+  "language": "typescript",
+  "app": "npx tsx main.ts",
+  "projectId": "hermes-fly-starter",
+  "terraformProviders": ["hashicorp/null@~> 3.2"],
+  "codeMakerOutput": ".gen",
+  "context": {}
+}
